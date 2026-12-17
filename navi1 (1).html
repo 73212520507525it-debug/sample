@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nandha College - Student Registration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eaf4ff;
+            margin: 0;
+            color: #222;
+        }
+        header {
+            background: #123b66;
+            color: white;
+            text-align: center;
+            padding: 24px 12px;
+        }
+        nav {
+            background: #d5e8fa;
+            text-align: center;
+            padding: 14px;
+        }
+        nav a {
+            color: #123b66;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 10px;
+        }
+        main {
+            max-width: 900px;
+            margin: 22px auto;
+            padding: 0 16px;
+        }
+        section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 18px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #00000012;
+        }
+        h2 { color: #123b66; }
+        .campus {
+            background: #dcecff;
+            border: 2px dashed #6c9dcc;
+            border-radius: 8px;
+            text-align: center;
+            padding: 35px 10px;
+            color: #174b78;
+            font-size: 22px;
+            font-weight: bold;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+        th, td {
+            border: 1px solid #8aa9c5;
+            padding: 10px;
+            text-align: left;
+        }
+        th { background: #d5e8fa; }
+        label { display: inline-block; margin-bottom: 6px; }
+        input[type="text"], input[type="email"], input[type="password"],
+        input[type="date"], select, textarea {
+            width: 100%;
+            max-width: 480px;
+            box-sizing: border-box;
+            padding: 9px;
+            border: 1px solid #9aafc2;
+            border-radius: 5px;
+        }
+        .field { margin: 12px 0; }
+        button, input[type="submit"], input[type="reset"] {
+            background: #123b66;
+            color: white;
+            border: 0;
+            padding: 10px 18px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-right: 8px;
+        }
+        footer {
+            background: #123b66;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+        pre {
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+            background: #172333;
+            color: #e9f2ff;
+            padding: 18px;
+            border-radius: 8px;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+    <header id="home">
+        <h1>NANDHA COLLEGE OF TECHNOLOGY</h1>
+        <h2 style="color:white">Student Registration Portal</h2>
+        <p>Welcome to the Department of Information Technology</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#courses">Courses</a>
+        <a href="#register">Registration</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Welcome Students!</h2>
+            <p>Welcome to Nandha College of Technology. Our college provides quality education,
+            technical skills and practical knowledge to develop future professionals.</p>
+            <div class="campus" role="img" aria-label="College campus illustration">
+                NANDHA COLLEGE<br>OF TECHNOLOGY
+            </div>
+        </section>
+
+        <section id="about">
+            <h2>About Our College</h2>
+            <p>Our college focuses on academic excellence, innovation, research and career
+            development. Students are encouraged to participate in workshops, seminars and
+            technical events.</p>
+            <h3>Our Facilities</h3>
+            <ul>
+                <li>Computer Laboratories</li>
+                <li>Digital Library</li>
+                <li>Smart Classrooms</li>
+                <li>Sports Facilities</li>
+                <li>Placement Training</li>
+            </ul>
+        </section>
+
+        <section id="courses">
+            <h2>Available Departments</h2>
+            <table>
+                <tr><th>S.No</th><th>Department</th><th>Course Duration</th></tr>
+                <tr><td>1</td><td>Information Technology</td><td>4 Years</td></tr>
+                <tr><td>2</td><td>Computer Science</td><td>4 Years</td></tr>
+                <tr><td>3</td><td>Electronics</td><td>4 Years</td></tr>
+                <tr><td>4</td><td>Mechanical Engineering</td><td>4 Years</td></tr>
+            </table>
+        </section>
+
+        <section id="register">
+            <h2>Student Registration Form</h2>
+            <form onsubmit="event.preventDefault(); alert('Registration form submitted for demonstration!');">
+                <div class="field"><label for="student">Student Name:</label><br>
+                    <input id="student" type="text" placeholder="Enter your name" required></div>
+                <div class="field"><label for="regno">Register Number:</label><br>
+                    <input id="regno" type="text" placeholder="Enter register number"></div>
+                <div class="field"><label for="email">Email Address:</label><br>
+                    <input id="email" type="email" placeholder="Enter your email"></div>
+                <div class="field"><label for="password">Password:</label><br>
+                    <input id="password" type="password" placeholder="Enter password"></div>
+                <div class="field"><label for="dob">Date of Birth:</label><br>
+                    <input id="dob" type="date"></div>
+                <div class="field"><label>Gender:</label><br>
+                    <input type="radio" name="gender" id="male"><label for="male">Male</label>
+                    <input type="radio" name="gender" id="female"><label for="female">Female</label>
+                    <input type="radio" name="gender" id="other"><label for="other">Other</label></div>
+                <div class="field"><label for="department">Department:</label><br>
+                    <select id="department">
+                        <option value="">Select Department</option>
+                        <option>Information Technology</option>
+                        <option>Computer Science</option>
+                        <option>Electronics</option>
+                        <option>Mechanical</option>
+                    </select></div>
+                <div class="field"><label>Skills:</label><br>
+                    <input type="checkbox" id="python"><label for="python">Python</label>
+                    <input type="checkbox" id="java"><label for="java">Java</label>
+                    <input type="checkbox" id="html"><label for="html">HTML</label>
+                    <input type="checkbox" id="cprog"><label for="cprog">C Programming</label></div>
+                <div class="field"><label for="photo">Upload Photo:</label><br>
+                    <input id="photo" type="file" accept="image/*"></div>
+                <div class="field"><label for="address">Address:</label><br>
+                    <textarea id="address" rows="4" placeholder="Enter your address"></textarea></div>
+                <div class="field"><input type="checkbox" id="agree" required>
+                    <label for="agree">I agree to the terms and conditions.</label></div>
+                <input type="submit" value="Register">
+                <input type="reset" value="Clear">
+            </form>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p><strong>College:</strong> Nandha College of Technology</p>
+            <p><strong>Location:</strong> Erode, Tamil Nadu</p>
+            <p><strong>Website:</strong> <a href="https://nandhatech.org/" target="_blank">Nandha College Website</a></p>
+        </section>
+
+        <section>
+            <h2>HTML Source Code</h2>
+            <p>The complete source code for this page is included in the file. Open this file in a text editor to view or edit the HTML and CSS.</p>
+        </section>
+    </main>
+
+    <footer>
+        <h3>Thank You!</h3>
+        <p>Copyright 2026 - Nandha College of Technology</p>
+    </footer>
+</body>
+</html>
